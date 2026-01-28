@@ -82,5 +82,6 @@ private:
   rclcpp::Publisher<sensor_msgs::msg::PointCloud2>::SharedPtr aw_points_base_pub_{};
 
   std::shared_ptr<WatchdogTimer> cloud_watchdog_;
+  builtin_interfaces::msg::Time scan_timestamp_;
 };
 }  // namespace nebula::ros
